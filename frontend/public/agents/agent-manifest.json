@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "protocol": "nsdeploy",
+  "site_name": "Frisk",
+  "description": "AgentProof + Consent Gate: background check and permission slip for AI agents.",
+  "peer_policy": {
+    "mode": "open",
+    "deny_origins": []
+  },
+  "actions": {
+    "version": 1,
+    "module": "frisk-actions.js",
+    "agentTools": ["run_audit"]
+  },
+  "llm_router": {
+    "base_url": "http://127.0.0.1:8787/v1",
+    "byok_router": "https://openrouter.ai/api/v1",
+    "default_model": "llama-3.3-70b-versatile",
+    "publisher_funded": true
+  },
+  "networks": [
+    {
+      "name": "frisk",
+      "front_man": "frisk",
+      "hocon": "frisk.network.json",
+      "description": "Audits peer agent networks and enforces Consent Gate rules."
+    }
+  ]
+}
