@@ -1,0 +1,3 @@
+name = "frisk-groq-worker"
+main = "index.ts"
+compatibility_date = "2025-12-01"
