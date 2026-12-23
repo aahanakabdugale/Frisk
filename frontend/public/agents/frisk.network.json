@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "description": "Frisk three-agent network: frisk (front agent), inspector (checks), and explainer (plain-language summary)."
+  },
+  "tools": [
+    {
+      "name": "frisk",
+      "function": {
+        "description": "Front agent that receives an audit request and delegates technical checks to inspector and summary formatting to explainer."
+      },
+      "instructions": "You are Frisk, the front agent. When asked to audit a peer agent network URL, delegate the inspection to inspector, then pass the findings to explainer. Never alter any Pass, Warn, Fail, or Not checked result.",
+      "tools": [
+        "inspector",
+        "explainer"
+      ]
+    },
+    {
+      "name": "inspector",
+      "function": {
+        "description": "Runs AgentProof checks (A1 spec, A3 over-asking, A6 injection) on a peer URL."
+      },
+      "instructions": "Run the registered website_run_audit action for the requested peer_url and return the exact structured findings without modifying any status.",
+      "tools": [
+        "website_run_audit"
+      ]
+    },
+    {
+      "name": "explainer",
+      "function": {
+        "description": "Turns technical AgentProof findings into plain, beginner-friendly language without changing any result."
+      },
+      "instructions": "Summarize the findings from inspector in plain language. You must preserve every Pass, Warn, Fail, and Not checked label and all scope disclaimers.",
+      "tools": []
+    },
+    {
+      "name": "website_run_audit",
+      "toolbox": "website_run_audit"
+    }
+  ]
+}
