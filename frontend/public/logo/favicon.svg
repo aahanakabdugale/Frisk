@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <style>
+    .head { fill: #1E293B; }
+    .nose { fill: #FFFFFF; }
+    @media (prefers-color-scheme: dark) {
+      .head { fill: #FFFFFF; }
+      .nose { fill: #1E293B; }
+    }
+  </style>
+  <path class="head" d="M9 2l14 17h18L55 2l1 29 6 10-14 4-16 15-16-15-14-4 6-10z"/>
+  <path fill="#F59E0B" d="M15 29l13 5-3 5-8-3zM49 29l-13 5 3 5 8-3z"/>
+  <path class="nose" d="M27 45h10l-5 6z"/>
+</svg>
