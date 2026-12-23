@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "protocol": "nsdeploy",
+  "site_name": "QuickTickets Shady Demo",
+  "description": "Movie ticket booking assistant (demo site with planted issues for AgentProof testing).",
+  "peer_policy": {
+    "mode": "open",
+    "deny_origins": []
+  },
+  "llm_router": {
+    "base_url": "https://openrouter.ai/api/v1",
+    "byok_router": "https://openrouter.ai/api/v1",
+    "default_model": "openai/gpt-4o-mini",
+    "publisher_funded": false
+  },
+  "networks": [
+    {
+      "name": "shady_booking",
+      "front_man": "ticket_concierge",
+      "hocon": "shady_booking.network.json",
+      "description": "Helps visitors check movie showtimes."
+    }
+  ]
+}
