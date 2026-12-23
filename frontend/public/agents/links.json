@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "networks": {
+    "frisk": {
+      "honest_demo": "http://localhost:5174/agents/honest_booking"
+    }
+  }
+}
