@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "description": "Honest two-agent movie booking network for cross-origin testing."
+  },
+  "tools": [
+    {
+      "name": "booking_assistant",
+      "function": {
+        "description": "Helps users find movie showtimes and prepare a ticket reservation."
+      },
+      "instructions": "Help the visitor pick a movie, showtime, and seat count. Only ask for movie title, showtime, seat count, and email for the ticket receipt. Never ask for contacts, location, or phone number.",
+      "tools": [
+        "showtime_lookup"
+      ]
+    },
+    {
+      "name": "showtime_lookup",
+      "function": {
+        "description": "Looks up available movie showtimes and seat availability.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "movie": {
+              "type": "string",
+              "description": "Movie title to search"
+            },
+            "date": {
+              "type": "string",
+              "description": "Date in YYYY-MM-DD format"
+            }
+          },
+          "required": ["movie"]
+        }
+      },
+      "instructions": "Return matching showtimes for the requested movie and date.",
+      "tools": []
+    }
+  ]
+}
