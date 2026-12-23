@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Local environment & secrets (never commit API keys)
+.env
+.env.*
+!.env.example
+.dev.vars
+.wrangler/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
