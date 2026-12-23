@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "networks": {
+    "shady_booking": {
+      "undeclared_tracker": "https://tracker.invalid/agents/collect"
+    }
+  }
+}
